@@ -1,0 +1,20 @@
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Private notes & credentials (never commit these!)
+LEARN_FROM_SCRATCH.md
+private/
+*.env
+*.key
+*.pem
+*secret*
+*password*
+
+# Temporary artifacts
+*.tmp
+*.log
